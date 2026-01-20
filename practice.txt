@@ -1,0 +1,20 @@
+# Linux commands
+pwd
+ls
+mkdir
+cd
+touch
+cat .txt
+vim .txt
+rm -rf .git
+
+
+# Git commands
+git init
+git status
+git add .
+git commit
+git config --global user.name "name"
+git config --global user.email "email@gmail.com"
+git log
+git branch
